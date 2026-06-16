@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (por si se usa para tooling después)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Builds locales
+dist/
+build/
+
+# Sensibles
+.env
+.env.local
+
+# Brand assets opcionales pesados (descomentar si el repo crece)
+# brand_assets/mockups/*.png

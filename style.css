@@ -1,0 +1,17 @@
+/*
+Theme Name: Rocatina
+Theme URI: https://github.com/CharlyHR/rocatina
+Author: CharlyHR
+Author URI: https://github.com/CharlyHR
+Description: Theme custom one-page para Rocatina Eventos. Alquiler de juegos premium para eventos infantiles. Contenido editable vía ACF, diseño fijo en código.
+Version: 0.1.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: rocatina
+Tags: one-page, custom, eventos
+*/
+
+/* Los estilos reales se cargan desde assets/css/ vía wp_enqueue_style en inc/enqueue.php */
